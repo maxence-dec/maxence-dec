@@ -1,16 +1,25 @@
-## Hi there 👋
+# o/
 
-<!--
-**maxence-dec/maxence-dec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I practice software development full-time: professionally, on personal projects, and out of interest in how dev tools and methods are evolving. **I want to understand how things work.**  
+I pay attention to how new tools, LLMs included, change the way software is built.
 
-Here are some ideas to get you started:
+**Always open to work opportunities, technical discussions, and collaboration on projects.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+**[formica-aco](https://github.com/maxence-dec/formica-aco)** · Rust, egui  
+An ant-colony foraging simulation built on stigmergy: ants find food and form trails with no leader and no map. The README covers how it was built: modular architecture, a fixed-timestep loop decoupled from rendering, and a migration from macroquad to eframe.
+
+---
+
+**[LeetAuto](https://github.com/maxence-dec/LeetAuto)**  
+A command-line tool to incrementally save accepted LeetCode submissions to disk, keeping the first and latest version per problem and language. It currently holds 80+ problems solved in SQL, C#, Rust, C and Python.
+
+## Stack
+
+Day-to-day: Rust · Python · C# · SQL · sh/bash  
+Also used: C/C++ · TypeScript (Angular) · Java
+
+## Find me
+
+[LinkedIn](https://www.linkedin.com/in/maxence-decourriere)
